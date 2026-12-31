@@ -4,3 +4,4 @@ def greet(name):
 print(greet("Developer"))
 print("Hello, Python!")
 print("I am learning AI and Machine Learning.")
+
